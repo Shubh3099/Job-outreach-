@@ -1,9 +1,9 @@
 {
- "updated": "2026-11-30",
+ "updated": "2026-12-01",
  "summary": {
-  "applied": 259,
+  "applied": 260,
   "rejected": 57,
-  "awaiting": 185,
+  "awaiting": 186,
   "blocked": 20
  },
  "insights": {
@@ -388,6 +388,11 @@
   }
  ],
  "recentApplications": [
+  {
+   "company": "RFS Business Solutions Pvt Ltd",
+   "role": "Customer Service Team Leader (US Night Shift) - Salt Lake, Kolkata",
+   "date": "2026-12-01"
+  },
   {
    "company": "Digitide Solutions (formerly Conneqt)",
    "role": "Senior Team Leader (Tele-collections) - Kolkata (Job 253905)",
@@ -779,6 +784,14 @@
   }
  ],
  "applications": [
+  {
+   "company": "RFS Business Solutions Pvt Ltd",
+   "role": "Customer Service Team Leader (US Night Shift) - Salt Lake, Kolkata",
+   "date": "2026-12-01",
+   "source": "LinkedIn Easy Apply",
+   "status": "applied",
+   "emailNote": "LinkedIn confirmed: application sent"
+  },
   {
    "company": "Digitide Solutions (formerly Conneqt)",
    "role": "Senior Team Leader (Tele-collections) - Kolkata (Job 253905)",
