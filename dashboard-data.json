@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-10",
  "summary": {
-  "applied": 260,
+  "applied": 261,
   "rejected": 59,
-  "awaiting": 184,
+  "awaiting": 185,
   "blocked": 20
  },
  "insights": {
@@ -401,6 +401,11 @@
  ],
  "recentApplications": [
   {
+   "company": "Synergy Health 360",
+   "role": "India Operations & People Development Manager - US Healthcare (Remote)",
+   "date": "2026-12-10"
+  },
+  {
    "company": "RFS Business Solutions Pvt Ltd",
    "role": "Customer Service Team Leader (US Night Shift) - Salt Lake, Kolkata",
    "date": "2026-12-01"
@@ -796,6 +801,14 @@
   }
  ],
  "applications": [
+  {
+   "company": "Synergy Health 360",
+   "role": "India Operations & People Development Manager - US Healthcare (Remote)",
+   "date": "2026-12-10",
+   "source": "Indeed Apply",
+   "status": "applied",
+   "emailNote": "Submitted via Indeed (flagged: 5 yrs ops mgmt required); expected CTC 9 LPA"
+  },
   {
    "company": "RFS Business Solutions Pvt Ltd",
    "role": "Customer Service Team Leader (US Night Shift) - Salt Lake, Kolkata",
