@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-11",
  "summary": {
-  "applied": 262,
+  "applied": 263,
   "rejected": 59,
-  "awaiting": 186,
+  "awaiting": 187,
   "blocked": 20
  },
  "insights": {
@@ -400,6 +400,11 @@
   }
  ],
  "recentApplications": [
+  {
+   "company": "Wise",
+   "role": "Customer Support Senior Team Lead - Hyderabad",
+   "date": "2026-12-11"
+  },
   {
    "company": "DoorDash India",
    "role": "Support Operations Trainer - Hyderabad",
@@ -806,6 +811,14 @@
   }
  ],
  "applications": [
+  {
+   "company": "Wise",
+   "role": "Customer Support Senior Team Lead - Hyderabad",
+   "date": "2026-12-11",
+   "source": "SmartRecruiters (wise.jobs)",
+   "status": "applied",
+   "emailNote": "Submitted by user; ₹17–20 LPA + stock; relocation to Hyderabad"
+  },
   {
    "company": "DoorDash India",
    "role": "Support Operations Trainer - Hyderabad",
