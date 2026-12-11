@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "summary": {
-  "applied": 261,
+  "applied": 262,
   "rejected": 59,
-  "awaiting": 185,
+  "awaiting": 186,
   "blocked": 20
  },
  "insights": {
@@ -400,6 +400,11 @@
   }
  ],
  "recentApplications": [
+  {
+   "company": "DoorDash India",
+   "role": "Support Operations Trainer - Hyderabad",
+   "date": "2026-12-11"
+  },
   {
    "company": "Synergy Health 360",
    "role": "India Operations & People Development Manager - US Healthcare (Remote)",
@@ -801,6 +806,14 @@
   }
  ],
  "applications": [
+  {
+   "company": "DoorDash India",
+   "role": "Support Operations Trainer - Hyderabad",
+   "date": "2026-12-11",
+   "source": "Indeed Apply",
+   "status": "applied",
+   "emailNote": "Submitted by user via Indeed (relocation to Hyderabad OK)"
+  },
   {
    "company": "Synergy Health 360",
    "role": "India Operations & People Development Manager - US Healthcare (Remote)",
