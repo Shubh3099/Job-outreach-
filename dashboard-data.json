@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-28",
  "summary": {
-  "applied": 266,
+  "applied": 267,
   "rejected": 59,
-  "awaiting": 190,
+  "awaiting": 191,
   "blocked": 20
  },
  "insights": {
@@ -400,6 +400,11 @@
   }
  ],
  "recentApplications": [
+  {
+   "company": "Demographic Services",
+   "role": "Process Trainer – International Voice - Hyderabad",
+   "date": "2026-12-28"
+  },
   {
    "company": "Blackbaud",
    "role": "Team Lead, Customer Support - Hyderabad (R0014920)",
@@ -826,6 +831,14 @@
   }
  ],
  "applications": [
+  {
+   "company": "Demographic Services",
+   "role": "Process Trainer – International Voice - Hyderabad",
+   "date": "2026-12-28",
+   "source": "Indeed",
+   "status": "applied",
+   "emailNote": "Submitted via Indeed Apply; pay up to 7.5 LPA; relocation to Hyderabad"
+  },
   {
    "company": "Blackbaud",
    "role": "Team Lead, Customer Support - Hyderabad (R0014920)",
