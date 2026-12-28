@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-11",
+ "updated": "2026-12-28",
  "summary": {
-  "applied": 263,
+  "applied": 266,
   "rejected": 59,
-  "awaiting": 187,
+  "awaiting": 190,
   "blocked": 20
  },
  "insights": {
@@ -400,6 +400,21 @@
   }
  ],
  "recentApplications": [
+  {
+   "company": "Blackbaud",
+   "role": "Team Lead, Customer Support - Hyderabad (R0014920)",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "DAZN",
+   "role": "Team Leader - CS - Hyderabad",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "DoorDash India",
+   "role": "Team Leader, Customer Experience - Hyderabad",
+   "date": "2026-12-28"
+  },
   {
    "company": "Wise",
    "role": "Customer Support Senior Team Lead - Hyderabad",
@@ -811,6 +826,30 @@
   }
  ],
  "applications": [
+  {
+   "company": "Blackbaud",
+   "role": "Team Lead, Customer Support - Hyderabad (R0014920)",
+   "date": "2026-12-28",
+   "source": "Blackbaud careers (via Indeed)",
+   "status": "applied",
+   "emailNote": "Submitted; US-hours shift; expected 8 LPA; relocation to Hyderabad"
+  },
+  {
+   "company": "DAZN",
+   "role": "Team Leader - CS - Hyderabad",
+   "date": "2026-12-28",
+   "source": "Indeed",
+   "status": "applied",
+   "emailNote": "Submitted via Indeed Apply; relocation to Hyderabad"
+  },
+  {
+   "company": "DoorDash India",
+   "role": "Team Leader, Customer Experience - Hyderabad",
+   "date": "2026-12-28",
+   "source": "Indeed",
+   "status": "applied",
+   "emailNote": "Submitted via Indeed Apply; relocation to Hyderabad"
+  },
   {
    "company": "Wise",
    "role": "Customer Support Senior Team Lead - Hyderabad",
