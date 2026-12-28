@@ -1,9 +1,9 @@
 {
  "updated": "2026-12-28",
  "summary": {
-  "applied": 267,
+  "applied": 269,
   "rejected": 59,
-  "awaiting": 191,
+  "awaiting": 193,
   "blocked": 20
  },
  "insights": {
@@ -400,6 +400,16 @@
   }
  ],
  "recentApplications": [
+  {
+   "company": "InvoiceCloud",
+   "role": "Customer Support Manager - Hyderabad",
+   "date": "2026-12-28"
+  },
+  {
+   "company": "Tide",
+   "role": "Team Lead, Plus, Customer Support (UK) - Hyderabad",
+   "date": "2026-12-28"
+  },
   {
    "company": "Demographic Services",
    "role": "Process Trainer – International Voice - Hyderabad",
@@ -831,6 +841,22 @@
   }
  ],
  "applications": [
+  {
+   "company": "InvoiceCloud",
+   "role": "Customer Support Manager - Hyderabad",
+   "date": "2026-12-28",
+   "source": "Indeed",
+   "status": "applied",
+   "emailNote": "Submitted via Indeed Apply; US hours (8AM–6PM EST); relocation to Hyderabad"
+  },
+  {
+   "company": "Tide",
+   "role": "Team Lead, Plus, Customer Support (UK) - Hyderabad",
+   "date": "2026-12-28",
+   "source": "Indeed",
+   "status": "applied",
+   "emailNote": "Submitted via Indeed Apply; expected 8 LPA; immediate joiner; hybrid"
+  },
   {
    "company": "Demographic Services",
    "role": "Process Trainer – International Voice - Hyderabad",
